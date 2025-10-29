@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz de Curiosidades 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Tela inicial -->
+  <div id="login-screen" class="screen active">
+    <h1>Quiz de Curiosidades 💕</h1>
+    <input type="text" id="username" placeholder="Seu nome">
+    <button onclick="login()">Entrar</button>
+    <button onclick="showHowToPlay()">Como jogar 🎀</button>
+  </div>
+
+  <!-- Menu principal -->
+  <div id="menu-screen" class="screen">
+    <h1>Bem-vinda(o), <span id="playerName"></span>! 💐</h1>
+    <button onclick="startGame()">Jogar 🎲</button>
+    <button onclick="showAcertos()">Seus acertos 🌟</button>
+    <button onclick="logout()">Sair 🚪</button>
+  </div>
+
+  <!-- Como jogar -->
+  <div id="howto-screen" class="screen">
+    <h2>Como Jogar 🌸</h2>
+    <p>
+      Primeiro, digite seu <strong>nome ou usuário</strong> e clique em <b>“Entrar”</b>.<br>
+      Você verá três opções:
+    </p>
+    <p>
+      🎲 <b>Jogar</b> — responda perguntas e aumente seus acertos.<br>
+      🌟 <b>Seus acertos</b> — confira quantas questões você acertou.<br>
+      🚪 <b>Sair</b> — volta para a tela inicial.
+    </p>
+    <p>
+      Nosso quiz tem como objetivo reunir informações que evidenciam a 
+      <strong>banalização da sociedade diante de certas causas sociais</strong>.<br>
+      Aprenda, reflita e divirta-se! 💭
+    </p>
+    <button onclick="backToLogin()">Voltar</button>
+  </div>
+
+  <!-- Tela do jogo -->
+  <div id="game-screen" class="screen">
+    <h2>Quiz de Curiosidades 🎀</h2>
+    <div id="question-area">Clique em "Sortear Pergunta"!</div>
+    <button id="draw-btn" onclick="drawQuestion()">Sortear Pergunta 🍀</button>
+    <div id="answers"></div>
+    <button onclick="backToMenu()">Voltar</button>
+  </div>
+
+  <!-- Tela de acertos -->
+  <div id="acertos-screen" class="screen">
+    <h2>Seus Acertos 🌟</h2>
+    <div id="acertos-count">Você ainda não começou o jogo!</div>
+    <button onclick="backToMenu()">Voltar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
